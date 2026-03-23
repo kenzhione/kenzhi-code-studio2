@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>KENZHI CODE STUDIO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="header">
+⚡ KENZHI CODE STUDIO PRO
+</div>
+
+<div id="layout">
+
+<div id="explorer">
+
+<h3>FILES</h3>
+
+<button onclick="newFile()">New File</button>
+
+<ul id="fileList"></ul>
+
+</div>
+
+<div id="editor"></div>
+
+<div id="preview">
+<iframe id="frame"></iframe>
+</div>
+
+</div>
+
+<div id="toolbar">
+
+<button onclick="runCode()">Preview</button>
+
+<button onclick="downloadProject()">Download</button>
+
+<button onclick="toggleAI()">AI</button>
+
+</div>
+
+<div id="aiPanel">
+
+<div id="aiMessages"></div>
+
+<input id="aiInput" placeholder="Ask AI...">
+
+<button onclick="askAI()">Send</button>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.34.1/min/vs/loader.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
